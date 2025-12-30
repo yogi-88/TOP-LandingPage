@@ -1,0 +1,112 @@
+body {
+  background-color: beige;
+}
+
+.header-container {
+  background-color: #1f2937;
+  font-family: Roboto;
+}
+.logo-link-container {
+  display: flex;
+}
+.hero-logo-text {
+  color: #f9faf8;
+  font-size: 24px;
+}
+.link-text {
+  color: #e5e7eb;
+  font-size: 18px;
+  list-style: none;
+  display: flex;
+}
+
+.information-container {
+}
+h1 {
+  color: #f9faf8;
+  font-weight: 900;
+  font-size: 48px;
+}
+.information-header-text {
+  font-size: 36px;
+  font-family: Roboto;
+  font-weight: 900;
+  color: #1f2937;
+  text-align: center;
+}
+.hero-secondary-text {
+  color: #e5e7eb;
+  font-size: 18px;
+}
+.illustration-img-container {
+  display: flex;
+  margin-bottom: 100px;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: white;
+  border: 6px solid skyblue;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 20px;
+}
+
+.quote-container {
+  font-family: Roboto;
+  background-color: #e5e7eb;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+}
+
+.quote-text {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.sign-up-container {
+  background-color: #3882f6;
+  display: flex;
+  margin-top: 80px;
+  margin-bottom: 80px;
+  margin-left: 80px;
+  margin-right: 80px;
+  justify-content: space-around;
+}
+
+.footer-container {
+  background-color: #1f2937;
+  font-family: Roboto;
+  color: #f9faf8;
+  height: 60px;
+  text-align: center;
+  padding-top: 30px;
+  padding-bottom: 20px;
+}
+
+.sign-up-btn {
+  color: #f9faf8;
+  background-color: #3882f6;
+  height: 40px;
+  width: 120px;
+  border-radius: 10px;
+  border: 2px white solid;
+}
+.call-action-heading-text {
+  color: #f9faf8;
+  font-weight: 900;
+  font-size: 18px;
+}
+.call-action-p {
+  color: #e5e7eb;
+}
+.call-to-action-text-container {
+  padding-left: 80px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.callaction-signup {
+  padding-top: 40px;
+  padding-bottom: 10px;
+}
